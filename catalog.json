@@ -5,7 +5,7 @@
       "ru": {
         "version": "1.7",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/tournament/Battlebound_Tournament_1.7_RU.zip",
-        "sha256": "875A89426B23F40DEC7A31F0677EB5DD704BA9D0571D2524186D1BEF003A6A09",
+        "sha256": "50b68a050d129e0edb5a3b249d9aed0064366ce1e1054be1fa1cc396b2a84171",
         "folder_name": "Battlebound Tournament RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/tournament_1.7"
@@ -13,7 +13,7 @@
       "en": {
         "version": "1.7",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/tournament/Battlebound_Tournament_1.7_EN.zip",
-        "sha256": "6AB7192542F1A7E5648D03089E56E9FDC6BE2C90BB12A467ACB537CF15A322CB",
+        "sha256": "e4f443565bcaba3baae2f9dd1c14006cf17e0183e28c771d9068eaa2eca0f7a7",
         "folder_name": "Battlebound Tournament EN",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/tournament_1.7"
@@ -41,7 +41,7 @@
   "ru": {
     "version": "1.0",
     "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_1.0_RU.zip",
-    "sha256": "FE86913CFBB21D765A25C4CDA8C0E143B634AAE59ECEECEC77AF4CA415F74240",
+    "sha256": "956ba3027c1cda4055754cf0e4278b581d17fd37be8319573feae55c829b0a67",
     "folder_name": "Battlebound The Slaughter RU",
     "min_core_version": "1.6",
     "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter_1.0"
@@ -49,7 +49,7 @@
   "en": {
     "version": "1.0",
     "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_1.0_EN.zip",
-    "sha256": "B034AD2AD3B260B0242FB550296610784498DE514537CD740D35DEAAB82F39E9",
+    "sha256": "0dc79aa216738fcea3a4d4ba96aa09bbd0cd7743ac2ee5622b72eed4304237e1",
     "folder_name": "Battlebound The Slaughter EN",
     "min_core_version": "1.6",
     "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter_1.0"
