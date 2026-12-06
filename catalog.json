@@ -23,7 +23,7 @@
       "ru": {
         "version": "1.3",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/capture_the_flag/Battlebound_Capture_the_Flag_1.3_RU.zip",
-        "sha256": "20ECE0279DF7DA22B7DDC0ADFBEDA2FA1F7A6E2F9E54FCF264470B355FB35324",
+        "sha256": "118123642CA799DBF1330CE3AB3EF5E3BF89B002E9E55F4857AA7745E4C7B648",
         "folder_name": "Battlebound Capture the Flag RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/capture_the_flag_1.3"
@@ -31,7 +31,7 @@
       "en": {
         "version": "1.3",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/capture_the_flag/Battlebound_Capture_the_Flag_1.3_EN.zip",
-        "sha256": "7796F7C8F597DFFDFBC28AEBD6F7B37A0A402AF0857E7E7BEBC9239196438D94",
+        "sha256": "fc777ac751f134eaed6367ca58c9a2433ea85e405f4c5c9ea37c5fc8167355f7",
         "folder_name": "Battlebound Capture the Flag EN",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/capture_the_flag_1.3"
