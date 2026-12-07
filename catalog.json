@@ -28,7 +28,7 @@
       "ru": {
         "version": "1.3",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/capture_the_flag/Battlebound_Capture_the_Flag_RU.zip",
-        "sha256": "118123642CA799DBF1330CE3AB3EF5E3BF89B002E9E55F4857AA7745E4C7B648",
+        "sha256": "118123642ca799dbf1330ce3ab3ef5e3bf89b002e9e55f4857aa7745e4c7b648",
         "folder_name": "Battlebound Capture the Flag RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/capture_the_flag"
@@ -43,22 +43,22 @@
       }
     },
     "the_slaughter": {
-  "ru": {
-    "version": "1.0",
-    "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_RU.zip",
-    "sha256": "956ba3027c1cda4055754cf0e4278b581d17fd37be8319573feae55c829b0a67",
-    "folder_name": "Battlebound The Slaughter RU",
-    "min_core_version": "1.6",
-    "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
-  },
-  "en": {
-    "version": "1.0",
-    "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_EN.zip",
-    "sha256": "0dc79aa216738fcea3a4d4ba96aa09bbd0cd7743ac2ee5622b72eed4304237e1",
-    "folder_name": "Battlebound The Slaughter EN",
-    "min_core_version": "1.6",
-    "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
-  }
-}
+      "ru": {
+        "version": "1.0",
+        "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_RU.zip",
+        "sha256": "956ba3027c1cda4055754cf0e4278b581d17fd37be8319573feae55c829b0a67",
+        "folder_name": "Battlebound The Slaughter RU",
+        "min_core_version": "1.6",
+        "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
+      },
+      "en": {
+        "version": "1.0",
+        "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_EN.zip",
+        "sha256": "0dc79aa216738fcea3a4d4ba96aa09bbd0cd7743ac2ee5622b72eed4304237e1",
+        "folder_name": "Battlebound The Slaughter EN",
+        "min_core_version": "1.6",
+        "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
+      }
+    }
   }
 }
