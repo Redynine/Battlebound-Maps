@@ -1,7 +1,7 @@
 {
   "format": 1,
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "message_ru": "В данный момент проводятся технические работы. Возможны проблемы в работе каталога.",
     "message_en": "Maintenance is currently in progress. Some catalog features may not work correctly."
   },
