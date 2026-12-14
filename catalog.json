@@ -8,17 +8,17 @@
   "modes": {
     "tournament": {
       "ru": {
-        "version": "1.7",
+        "version": "1.8",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/tournament/Battlebound_Tournament_RU.zip",
-        "sha256": "7e7689dcc9fe23154470e830f98ccee0f5fef7f2e9dae34263facf6d81e79a96",
+        "sha256": "53a20e98ea99cf0708b71eced2ece020fb23488d8e3e9932a9ca8ebd1425de03",
         "folder_name": "Battlebound Tournament RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/tournament"
       },
       "en": {
-        "version": "1.7",
+        "version": "1.8",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/tournament/Battlebound_Tournament_EN.zip",
-        "sha256": "e4f443565bcaba3baae2f9dd1c14006cf17e0183e28c771d9068eaa2eca0f7a7",
+        "sha256": "86662a5b1062c237166a1c418a0788f2c8b9ccf641b0a19f0ab0b5a560f86221",
         "folder_name": "Battlebound Tournament EN",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/tournament"
@@ -26,17 +26,17 @@
     },
     "capture_the_flag": {
       "ru": {
-        "version": "1.3",
+        "version": "1.4",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/capture_the_flag/Battlebound_Capture_the_Flag_RU.zip",
-        "sha256": "118123642ca799dbf1330ce3ab3ef5e3bf89b002e9e55f4857aa7745e4c7b648",
+        "sha256": "8762ed5144084fc5df0fe9a5561ac672fa149489d8e383f6c4d748e860771442",
         "folder_name": "Battlebound Capture the Flag RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/capture_the_flag"
       },
       "en": {
-        "version": "1.3",
+        "version": "1.4",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/capture_the_flag/Battlebound_Capture_the_Flag_EN.zip",
-        "sha256": "fc777ac751f134eaed6367ca58c9a2433ea85e405f4c5c9ea37c5fc8167355f7",
+        "sha256": "1fb6add70d2e6fa608613f8436871d4b255b0b31f68bc5cfd0f3a9541b009593",
         "folder_name": "Battlebound Capture the Flag EN",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/capture_the_flag"
@@ -44,17 +44,17 @@
     },
     "the_slaughter": {
       "ru": {
-        "version": "1.0",
+        "version": "1.1",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_RU.zip",
-        "sha256": "956ba3027c1cda4055754cf0e4278b581d17fd37be8319573feae55c829b0a67",
+        "sha256": "aad39a385b8ab284cd3a5b4e49444010cbd018f88b6813f22ab13cee7571c8fe",
         "folder_name": "Battlebound The Slaughter RU",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
       },
       "en": {
-        "version": "1.0",
+        "version": "1.1",
         "url": "https://github.com/Redynine/Battlebound-Maps/releases/download/the_slaughter/Battlebound_The_Slaughter_EN.zip",
-        "sha256": "0dc79aa216738fcea3a4d4ba96aa09bbd0cd7743ac2ee5622b72eed4304237e1",
+        "sha256": "daadc6bcd865aec749e626af36a2cb72fb51acfa7b5d5d969033a5f74190d0f8",
         "folder_name": "Battlebound The Slaughter EN",
         "min_core_version": "1.6",
         "download_page": "https://github.com/Redynine/Battlebound-Maps/releases/tag/the_slaughter"
